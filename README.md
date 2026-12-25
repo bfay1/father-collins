@@ -57,7 +57,7 @@ Add entries to the `memories` array in `data/family-and-parish.json`:
 }
 ```
 
-Section VI and its top navigation link appear automatically when `memories` has at least one item and stay omitted when `memories` is empty.
+Section VII and its top navigation link appear automatically when `memories` has at least one item and stay omitted when `memories` is empty.
 
 ## Building and verifying
 

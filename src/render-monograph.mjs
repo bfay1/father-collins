@@ -126,6 +126,61 @@ function renderSectionOneAside(model, totalWorks) {
           </aside>`;
 }
 
+function renderCitationSups(citationIds, refById) {
+  return citationIds
+    .map((id) => {
+      const ref = refById.get(id);
+      return `<sup class="mono-cite"><a href="#ref-${ref.number}" aria-label="Source ${ref.number}">[${ref.number}]</a></sup>`;
+    })
+    .join('');
+}
+
+function renderSourcesSection(references, criticalReception) {
+  const refItems = references
+    .map(
+      (ref) => `
+          <li id="ref-${ref.number}" class="mono-ref-item">
+            <span class="mono-ref-num">[${ref.number}]</span>
+            <div class="mono-ref-body">
+              <div class="mono-ref-citation">${escHtml(ref.citation)}</div>
+              <p class="mono-ref-note">${escHtml(ref.note)}${
+                ref.url
+                  ? ` <a class="mono-work-link" href="${escHtml(ref.url)}" target="_blank" rel="noopener noreferrer">${escHtml(ref.urlLabel || ref.url)}</a>`
+                  : ''
+              }</p>
+            </div>
+          </li>`
+    )
+    .join('');
+
+  const reviewOffset = references.length;
+  const reviewItems = criticalReception
+    .map(
+      (r, idx) => `
+          <li id="ref-${reviewOffset + idx + 1}" class="mono-ref-item">
+            <span class="mono-ref-num">[${reviewOffset + idx + 1}]</span>
+            <div class="mono-ref-body">
+              <div class="mono-ref-citation">${escHtml(r.reviewer)}, review of <em>${escHtml(r.workReviewed)}</em> by Raymond F. Collins, <em>${escHtml(r.journal)}</em> (<time datetime="${escHtml(r.year)}">${escHtml(r.year)}</time>).</div>
+              <p class="mono-ref-note"><a class="mono-work-link" href="${escHtml(r.url)}" target="_blank" rel="noopener noreferrer">${escHtml(r.url.replace(/^https?:\/\//, ''))}</a></p>
+            </div>
+          </li>`
+    )
+    .join('');
+
+  return `
+      <section class="mono-section" id="sources" aria-labelledby="heading-sources">
+        <span class="mono-section-num">Section VI</span>
+        <h2 class="mono-h2" id="heading-sources">Sources &amp; References</h2>
+        <p class="mono-thesis">Every biographical date, institutional post, book, and peer review on this page is traced below to its library authority record, academic journal DOI, institutional publication, publisher catalog, or family context.</p>
+        <h3 class="mono-subhead">Primary, Authority &amp; Institutional Sources</h3>
+        <ol class="mono-ref-list">${refItems}
+        </ol>
+        <h3 class="mono-subhead">Cited Journal Peer Reviews</h3>
+        <ol class="mono-ref-list" start="${reviewOffset + 1}">${reviewItems}
+        </ol>
+      </section>`;
+}
+
 function renderMemoriesSection(memories) {
   if (memories.length === 0) return '';
   const cards = memories
@@ -146,7 +201,7 @@ function renderMemoriesSection(memories) {
 
   return `
       <section class="mono-section" id="memories" aria-labelledby="heading-memories">
-        <span class="mono-section-num">Section VI</span>
+        <span class="mono-section-num">Section VII</span>
         <h2 class="mono-h2" id="heading-memories">Memories from Family, Parishioners &amp; Students</h2>
         <div class="mono-memories">${cards}
         </div>
@@ -222,7 +277,8 @@ function renderNotFoundHtml(model) {
 export function renderMonograph(model, options) {
   const siteOrigin = options.siteOrigin.replace(/\/+$/, '');
   const { biography, paulineWorks, family } = model;
-  const { subject, vocationNarrative, timeline, honorsAndLeadership } = biography;
+  const { subject, vocationNarrative, timeline, honorsAndLeadership, references } = biography;
+  const refById = new Map(references.map((r) => [r.id, r]));
 
   const lastVerified =
     biography.lastVerified >= paulineWorks.lastVerified
@@ -245,7 +301,8 @@ export function renderMonograph(model, options) {
     { href: '#where-to-start', label: 'III. Where to Start' },
     { href: '#chronological-vita', label: 'IV. Chronological Vita' },
     { href: '#critical-reception', label: 'V. Critical Reception' },
-    ...(hasMemories ? [{ href: '#memories', label: 'VI. Family & Parish Memories' }] : []),
+    { href: '#sources', label: 'VI. Sources & References' },
+    ...(hasMemories ? [{ href: '#memories', label: 'VII. Family & Parish Memories' }] : []),
   ];
 
   const navHtml = navItems
@@ -253,7 +310,10 @@ export function renderMonograph(model, options) {
     .join('\n          ');
 
   const vocationParagraphsHtml = vocationNarrative.paragraphs
-    .map((p, idx) => `<p${idx === 0 ? ' class="mono-lead"' : ''}>${escHtml(p)}</p>`)
+    .map(
+      (p, idx) =>
+        `<p${idx === 0 ? ' class="mono-lead"' : ''}>${escHtml(p.text)} ${renderCitationSups(p.citationIds, refById)}</p>`
+    )
     .join('\n            ');
 
   const pillarsHtml = paulineWorks.pillars
@@ -285,7 +345,8 @@ export function renderMonograph(model, options) {
               <li>
                 <div class="mono-honor-year">${escHtml(h.year)}</div>
                 <div class="mono-honor-title"><a href="${escHtml(h.sourceUrl)}" target="_blank" rel="noopener noreferrer">${escHtml(h.title)}</a></div>
-                <p class="mono-honor-detail">${escHtml(h.detail)}</p>
+                <p class="mono-honor-detail">${escHtml(h.detail)} ${renderCitationSups(h.citationIds, refById)}</p>
+                <div class="mono-honor-source">Source: <a href="${escHtml(h.sourceUrl)}" target="_blank" rel="noopener noreferrer">${escHtml(h.sourceLabel)}</a></div>
               </li>`
     )
     .join('');
@@ -306,13 +367,20 @@ export function renderMonograph(model, options) {
   const vitaRowsHtml = timeline
     .map((t) => {
       const trackLabel = t.track === 'providence-parish' ? 'Providence & Parish' : 'Scholarship & Leadership';
+      const inlineSources = t.sources
+        .map(
+          (s) =>
+            `<a href="${escHtml(s.url)}" target="_blank" rel="noopener noreferrer">${escHtml(s.label)}</a>`
+        )
+        .join(' · ');
       return `
                 <tr>
                   <th scope="row">${renderTimeRange(t.year)}</th>
                   <td>
-                    <div class="mono-vita__title">${escHtml(t.title)}</div>
+                    <div class="mono-vita__title">${escHtml(t.title)} ${renderCitationSups(t.citationIds, refById)}</div>
                     <div class="mono-vita__meta">${escHtml(t.institution)} · ${escHtml(t.location)} · <span class="mono-track-label">${escHtml(trackLabel)}</span></div>
                     <p class="mono-vita__summary">${escHtml(t.summary)}</p>
+                    <div class="mono-vita__sources">Source: ${inlineSources}</div>
                   </td>
                 </tr>`;
     })
@@ -404,7 +472,7 @@ ${safeJsonLd(structuredData)}
           <div>
             <span class="mono-section-num">Section II</span>
             <h2 class="mono-h2" id="heading-pauline-corpus">${escHtml(paulineWorks.overview.headline)}</h2>
-            <p class="mono-thesis">${escHtml(paulineWorks.overview.thesis)}</p>${pillarsHtml}
+            <p class="mono-thesis">${escHtml(paulineWorks.overview.thesis)} ${renderCitationSups(['selling-1995', 'biblio-1995', 'litpress'], refById)}</p>${pillarsHtml}
           </div>
           <aside class="mono-margin" aria-label="Honors and leadership">
             <h3>Honors &amp; Leadership</h3>
@@ -455,7 +523,7 @@ ${safeJsonLd(structuredData)}
         <h2 class="mono-h2" id="heading-critical-reception">Critical Reception in International Scholarship</h2>
         <div class="mono-reviews">${reviewsHtml}
         </div>
-      </section>${renderMemoriesSection(family.memories)}
+      </section>${renderSourcesSection(references, paulineWorks.criticalReception)}${renderMemoriesSection(family.memories)}
     </main>
 
     <footer class="mono-colophon">

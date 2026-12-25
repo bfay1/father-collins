@@ -1,6 +1,7 @@
 const ISO_DATE_RE = /^\d{4}-\d{2}-\d{2}$/;
 const ALLOWED_TRACKS = new Set(['providence-parish', 'scholarship']);
 const ALLOWED_AUDIENCES = new Set(['general', 'preachers', 'scholars']);
+const ALLOWED_REF_CATEGORIES = new Set(['authority', 'institutional', 'scholarly', 'publisher', 'reference', 'family']);
 
 function fail(pathLabel, message) {
   throw new Error(`Invalid ${pathLabel}: ${message}`);
@@ -113,12 +114,44 @@ function parseBiography(raw) {
     }),
   };
 
+  const references = requireArray(doc.references, 'biography.references', 1).map((item, idx) => {
+    const r = requireObject(item, `biography.references[${idx}]`);
+    const category = requireString(r.category, `biography.references[${idx}].category`);
+    if (!ALLOWED_REF_CATEGORIES.has(category)) {
+      fail(`biography.references[${idx}].category`, `unexpected category "${category}"`);
+    }
+    return {
+      id: requireString(r.id, `biography.references[${idx}].id`),
+      number: idx + 1,
+      category,
+      citation: requireString(r.citation, `biography.references[${idx}].citation`),
+      note: requireString(r.note, `biography.references[${idx}].note`),
+      url: r.url ? requireUrl(r.url, `biography.references[${idx}].url`) : null,
+      urlLabel: optionalString(r.urlLabel, `biography.references[${idx}].urlLabel`),
+    };
+  });
+
+  const referenceMap = new Map(references.map((r) => [r.id, r]));
+  function parseCitationIds(rawIds, pathLabel) {
+    return requireArray(rawIds, pathLabel, 1).map((id, idx) => {
+      const key = requireString(id, `${pathLabel}[${idx}]`);
+      if (!referenceMap.has(key)) {
+        fail(`${pathLabel}[${idx}]`, `unknown reference id "${key}"`);
+      }
+      return key;
+    });
+  }
+
   const rawNarrative = requireObject(doc.vocationNarrative, 'biography.vocationNarrative');
   const vocationNarrative = {
     heading: requireString(rawNarrative.heading, 'biography.vocationNarrative.heading'),
-    paragraphs: requireArray(rawNarrative.paragraphs, 'biography.vocationNarrative.paragraphs', 1).map((p, idx) =>
-      requireString(p, `biography.vocationNarrative.paragraphs[${idx}]`)
-    ),
+    paragraphs: requireArray(rawNarrative.paragraphs, 'biography.vocationNarrative.paragraphs', 1).map((p, idx) => {
+      const para = requireObject(p, `biography.vocationNarrative.paragraphs[${idx}]`);
+      return {
+        text: requireString(para.text, `biography.vocationNarrative.paragraphs[${idx}].text`),
+        citationIds: parseCitationIds(para.citationIds, `biography.vocationNarrative.paragraphs[${idx}].citationIds`),
+      };
+    }),
   };
 
   const timeline = requireArray(doc.timeline, 'biography.timeline', 1).map((item, idx) => {
@@ -135,6 +168,7 @@ function parseBiography(raw) {
       institution: requireString(t.institution, `biography.timeline[${idx}].institution`),
       location: requireString(t.location, `biography.timeline[${idx}].location`),
       summary: requireString(t.summary, `biography.timeline[${idx}].summary`),
+      citationIds: parseCitationIds(t.citationIds, `biography.timeline[${idx}].citationIds`),
       sources: requireArray(t.sources, `biography.timeline[${idx}].sources`, 1).map((src, sIdx) => {
         const s = requireObject(src, `biography.timeline[${idx}].sources[${sIdx}]`);
         return {
@@ -151,6 +185,8 @@ function parseBiography(raw) {
       year: requireString(h.year, `biography.honorsAndLeadership[${idx}].year`),
       title: requireString(h.title, `biography.honorsAndLeadership[${idx}].title`),
       detail: requireString(h.detail, `biography.honorsAndLeadership[${idx}].detail`),
+      citationIds: parseCitationIds(h.citationIds, `biography.honorsAndLeadership[${idx}].citationIds`),
+      sourceLabel: requireString(h.sourceLabel, `biography.honorsAndLeadership[${idx}].sourceLabel`),
       sourceUrl: requireUrl(h.sourceUrl, `biography.honorsAndLeadership[${idx}].sourceUrl`),
     };
   });
@@ -162,6 +198,7 @@ function parseBiography(raw) {
     vocationNarrative,
     timeline,
     honorsAndLeadership,
+    references,
   };
 }
 
