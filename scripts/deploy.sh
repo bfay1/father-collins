@@ -24,10 +24,12 @@ done
 ROOT_DIR="$(cd "$(dirname "$0")/.." && pwd)"
 cd "$ROOT_DIR"
 
-if ! command -v gcloud >/dev/null 2>&1; then
-  echo "gcloud CLI is required." >&2
-  exit 1
-fi
+for cmd in gcloud docker npm; do
+  if ! command -v "$cmd" >/dev/null 2>&1; then
+    echo "${cmd} CLI is required." >&2
+    exit 1
+  fi
+done
 
 ACTIVE_ACCOUNT="$(gcloud auth list --filter=status:ACTIVE --format='value(account)' | head -n 1)"
 if [[ -z "$ACTIVE_ACCOUNT" ]]; then
@@ -70,7 +72,6 @@ run_cmd npm run build
 
 REQUIRED_APIS=(
   "run.googleapis.com"
-  "cloudbuild.googleapis.com"
   "artifactregistry.googleapis.com"
 )
 
@@ -107,9 +108,19 @@ IMAGE_TAG="$(date -u +%Y%m%d%H%M%S)"
 if git rev-parse --short HEAD >/dev/null 2>&1; then
   IMAGE_TAG="$(git rev-parse --short HEAD)-${IMAGE_TAG}"
 fi
-IMAGE="${REGION}-docker.pkg.dev/${PROJECT_ID}/${REPO}/${SERVICE}:${IMAGE_TAG}"
+REGISTRY="${REGION}-docker.pkg.dev"
+IMAGE="${REGISTRY}/${PROJECT_ID}/${REPO}/${SERVICE}:${IMAGE_TAG}"
 
-run_cmd gcloud builds submit --tag "${IMAGE}" --project="${PROJECT_ID}" .
+run_cmd docker build --platform linux/amd64 -t "${IMAGE}" .
+
+if [[ "$DRY_RUN" == true ]]; then
+  echo "[dry-run] docker login -u oauth2accesstoken --password-stdin https://${REGISTRY} && docker push ${IMAGE}"
+else
+  DOCKER_CFG="$(mktemp -d)"
+  trap 'rm -rf "$DOCKER_CFG"' EXIT
+  gcloud auth print-access-token | docker --config "$DOCKER_CFG" login -u oauth2accesstoken --password-stdin "https://${REGISTRY}" >/dev/null
+  docker --config "$DOCKER_CFG" push "${IMAGE}"
+fi
 
 run_cmd gcloud run deploy "${SERVICE}" \
   --image="${IMAGE}" \

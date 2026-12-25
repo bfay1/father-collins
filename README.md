@@ -92,7 +92,7 @@ Deploy to Cloud Run in project `father-collins` (`us-east1`):
 npm run deploy
 ```
 
-The script checks the active `gcloud` account, runs `npm run build`, enables only missing APIs (`run.googleapis.com`, `cloudbuild.googleapis.com`, `artifactregistry.googleapis.com`), creates the `site` Artifact Registry repository if absent, builds the container image with Cloud Build, and deploys to Cloud Run with `--project=father-collins`.
+The script checks the active `gcloud` account, auto-detects the Cloud Run `SITE_URL` (`https://father-collins-169053515359.us-east1.run.app` unless `SITE_URL` is set), runs `npm run build`, enables only missing APIs (`run.googleapis.com`, `artifactregistry.googleapis.com`), creates the `site` Artifact Registry repository if absent, builds the `linux/amd64` container locally with Docker, pushes it to Artifact Registry using an isolated temporary Docker auth directory, and deploys to Cloud Run with `--project=father-collins`.
 
 ## Monthly cost
 
@@ -102,4 +102,3 @@ Estimated cost on GCP project `father-collins` at personal tribute traffic is **
 |---|---|---|---|
 | Cloud Run (`us-east1`, 128 MiB, 1 vCPU, min 0) | 2,000,000 requests, 180,000 vCPU-s, 360,000 GiB-s | Static HTML/CSS/fonts, scale-to-zero | $0.00 |
 | Artifact Registry (`site` repo) | 0.5 GB storage | ~20 MB Alpine nginx image | $0.00 |
-| Cloud Build | 2,500 build-minutes/month | ~1 minute per deploy | $0.00 |
