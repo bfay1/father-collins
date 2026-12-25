@@ -1,0 +1,15 @@
+.git
+.gitignore
+.gcloudignore
+.scratch
+verification
+node_modules
+dist.tmp
+dist.old
+*.md
+docs
+scripts
+src
+data
+package.json
+package-lock.json
