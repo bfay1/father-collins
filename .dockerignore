@@ -1,0 +1,7 @@
+node_modules
+.git
+.scratch
+verification
+*.md
+dist.tmp
+dist.old
