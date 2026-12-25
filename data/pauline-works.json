@@ -1,0 +1,323 @@
+{
+  "schemaVersion": "1.0",
+  "lastVerified": "2026-12-24",
+  "overview": {
+    "headline": "How Fr. Collins Changed How the World Reads St. Paul",
+    "thesis": "Across more than twenty books and over two hundred scholarly articles, Fr. Raymond F. Collins read St. Paul as a real pastor writing living letters to real communities. By combining Greco-Roman rhetorical analysis, ancient letter-writing conventions, and deep attention to how early Christian churches worshipped and argued, his commentaries became standard references in seminaries, universities, and parish studies across the English-speaking world and Europe."
+  },
+  "pillars": [
+    {
+      "id": "thessalonians",
+      "order": "I",
+      "epistles": "1 & 2 Thessalonians",
+      "title": "The Earliest Voice of St. Paul",
+      "summary": "At Louvain, Collins established himself as a foremost authority on 1 Thessalonians, the oldest surviving document in the New Testament. His studies clarified how Paul formed a young congregation through thanksgiving, memory, and ethical encouragement, culminating decades later in his 1 Thessalonians commentary for The Jerome Biblical Commentary for the Twenty-First Century.",
+      "works": [
+        {
+          "title": "Studies on the First Letter to the Thessalonians",
+          "year": 1984,
+          "publisher": "Leuven University Press / Peeters",
+          "series": "Bibliotheca Ephemeridum Theologicarum Lovaniensium (BETL 66)",
+          "isbn": "9789042906426",
+          "audience": "scholars",
+          "significance": "A foundational collection of textual, literary, and theological studies on Paul's earliest letter, reviewed internationally by leading Pauline scholars including I. Howard Marshall.",
+          "url": "https://doi.org/10.1163/27725472-05803015",
+          "urlLabel": "Evangelical Quarterly Review (DOI)"
+        },
+        {
+          "title": "The Thessalonian Correspondence",
+          "year": 1990,
+          "publisher": "Leuven University Press / Peeters",
+          "series": "BETL 87 (Edited by Raymond F. Collins)",
+          "isbn": "9789068312621",
+          "audience": "scholars",
+          "significance": "Convened and edited the landmark Colloquium Biblicum Lovaniense volume gathering the world's top scholars on the Thessalonian letters.",
+          "url": "https://doi.org/10.2143/ls.16.2.2013831",
+          "urlLabel": "Louvain Studies Essay on 1 Thessalonians (DOI)"
+        },
+        {
+          "title": "1 Thessalonians (in The Jerome Biblical Commentary for the Twenty-First Century)",
+          "year": 2021,
+          "publisher": "T&T Clark / Bloomsbury",
+          "series": "The Jerome Biblical Commentary for the Twenty-First Century",
+          "isbn": "9781350182875",
+          "audience": "preachers",
+          "significance": "Commissioned for the twenty-first-century revision of the premier single-volume Catholic biblical commentary, recognizing four decades of mastery on 1 Thessalonians.",
+          "url": "https://doi.org/10.5040/9781350182875.072",
+          "urlLabel": "Bloomsbury Theology and Religion Online (DOI)"
+        }
+      ]
+    },
+    {
+      "id": "corinthians",
+      "order": "II",
+      "epistles": "1 & 2 Corinthians",
+      "title": "Rhetoric, Division, and Community in Corinth",
+      "summary": "Few biblical scholars are entrusted with major critical commentaries on both Corinthian letters. Collins treated 1 and 2 Corinthians as coherent, flesh-and-blood acts of persuasive Greco-Roman letter-writing aimed at reconciling divided believers around the cross.",
+      "works": [
+        {
+          "title": "First Corinthians",
+          "year": 1999,
+          "publisher": "Liturgical Press (paperback 2006)",
+          "series": "Sacra Pagina, Vol. 7",
+          "isbn": "9780814659700",
+          "audience": "scholars",
+          "significance": "Winner of a 2000 Catholic Press Association Award. Pairs Collins's own fresh translation with rhetorical, epistolary, and socio-historical exegesis, placing Paul's appeal for unity inside the social world of Roman Corinth.",
+          "url": "https://doi.org/10.30965/25890468-04501031",
+          "urlLabel": "Biblische Zeitschrift Review (DOI)"
+        },
+        {
+          "title": "Second Corinthians",
+          "year": 2013,
+          "publisher": "Baker Academic",
+          "series": "Paideia: Commentaries on the New Testament",
+          "isbn": "9780801031861",
+          "audience": "preachers",
+          "significance": "Guides students, preachers, and pastors through the literary whole and emotional persuasion of Paul's most personal and turbulent correspondence.",
+          "url": "https://doi.org/10.1177/0034637316689562d",
+          "urlLabel": "Review & Expositor Review (DOI)"
+        }
+      ]
+    },
+    {
+      "id": "pastorals",
+      "order": "III",
+      "epistles": "1 & 2 Timothy, Titus & Deutero-Paulines",
+      "title": "The Living Legacy of Paul's School",
+      "summary": "Collins mapped how the generation after Paul preserved, adapted, and re-voiced his authority for settled congregations. Oxford University Press invited him to write the Oxford Bibliographies guide to the Pastoral Epistles.",
+      "works": [
+        {
+          "title": "Letters That Paul Did Not Write: The Epistle to the Hebrews and the Pauline Pseudepigrapha",
+          "year": 1988,
+          "publisher": "Michael Glazier / Liturgical Press (reprinted Wipf & Stock, 2005)",
+          "series": "Good News Studies, Vol. 28",
+          "isbn": "9781597524872",
+          "audience": "general",
+          "significance": "Explains clearly how ancient authorship worked and why the disputed letters remain vital witnesses to the living Pauline tradition.",
+          "url": "https://doi.org/10.2143/ls.20.2.542314",
+          "urlLabel": "Louvain Studies Bibliography (DOI)"
+        },
+        {
+          "title": "1 & 2 Timothy and Titus: A Commentary",
+          "year": 2002,
+          "publisher": "Westminster John Knox Press",
+          "series": "The New Testament Library",
+          "isbn": "9780664222475",
+          "audience": "scholars",
+          "significance": "A premier ecumenical critical commentary on the Pastoral Epistles, reviewed by leading British scholars Judith Lieu and Frances Young.",
+          "url": "https://doi.org/10.1177/001452460311401216",
+          "urlLabel": "The Expository Times Review (DOI)"
+        },
+        {
+          "title": "Pastorals (Oxford Bibliographies in Biblical Studies)",
+          "year": 2010,
+          "publisher": "Oxford University Press",
+          "series": "Oxford Bibliographies in Biblical Studies",
+          "isbn": null,
+          "audience": "scholars",
+          "significance": "Commissioned research guide mapping the modern scholarly literature on 1 and 2 Timothy and Titus.",
+          "url": "https://doi.org/10.1093/obo/9780195393361-0089",
+          "urlLabel": "Oxford Bibliographies (DOI)"
+        }
+      ]
+    },
+    {
+      "id": "imagery-ethics",
+      "order": "IV",
+      "epistles": "Pauline Rhetoric, Ministry & Ethics",
+      "title": "Metaphor, Money, Marriage, and Ministry",
+      "summary": "Because Collins never stopped serving parishes, his thematic studies ask what Paul's language actually does in real human lives: how Paul borrows images from athletics, farming, family, and law, and how New Testament texts speak to wealth, celibacy, marriage, and moral discernment.",
+      "works": [
+        {
+          "title": "The Power of Images in Paul",
+          "year": 2008,
+          "publisher": "Liturgical Press",
+          "series": "A Michael Glazier Book",
+          "isbn": "9780814659632",
+          "audience": "general",
+          "significance": "Traces how Paul uses vivid everyday metaphors from the Greco-Roman world (runners, builders, parents, and ambassadors) to make the gospel tangible across his undisputed letters.",
+          "url": "https://doi.org/10.15695/hmltc.v34i2.3351",
+          "urlLabel": "Homiletic Review (DOI)"
+        },
+        {
+          "title": "Accompanied by a Believing Wife: Ministry and Celibacy in the Earliest Christian Communities",
+          "year": 2013,
+          "publisher": "Liturgical Press",
+          "series": "A Michael Glazier Book",
+          "isbn": "9780814682135",
+          "audience": "preachers",
+          "significance": "A careful historical-critical study of Paul's writings on ministry, marriage, and celibacy in the earliest Christian communities.",
+          "url": "https://doi.org/10.1017/hor.2015.1",
+          "urlLabel": "Horizons Review (DOI)"
+        },
+        {
+          "title": "Wealth, Wages, and the Wealthy: New Testament Insight for Preachers and Teachers",
+          "year": 2017,
+          "publisher": "Liturgical Press",
+          "series": "A Michael Glazier Book",
+          "isbn": "9780814687840",
+          "audience": "preachers",
+          "significance": "Distills a lifetime of biblical study into practical, honest guidance on what the New Testament says about work, money, and generosity for Sunday homilies and adult faith formation.",
+          "url": "https://doi.org/10.1353/cbq.2019.0127",
+          "urlLabel": "Catholic Biblical Quarterly Review (DOI)"
+        },
+        {
+          "title": "Sexual Ethics and the New Testament: Behavior and Belief",
+          "year": 2000,
+          "publisher": "Crossroad / Herder & Herder",
+          "series": "Companions to the New Testament",
+          "isbn": "9780824518011",
+          "audience": "preachers",
+          "significance": "Examines New Testament sexual ethics, especially in Paul's letters, within first-century cultural realities rather than anachronistic proof-texting.",
+          "url": "https://d-nb.info/gnd/119285770",
+          "urlLabel": "German National Library Authority Record"
+        }
+      ]
+    },
+    {
+      "id": "preaching-teaching",
+      "order": "V",
+      "epistles": "Preaching, Formation & Lectures",
+      "title": "From the Seminar Room to the Pulpit",
+      "summary": "True to the young man from Providence who wanted to be a parish priest, Collins never kept his scholarship locked behind academic walls. He wrote handbooks for Sunday preachers, introductory guides for first-time readers, and full audio-video courses on St. Paul.",
+      "works": [
+        {
+          "title": "Preaching the Epistles",
+          "year": 1996,
+          "publisher": "Paulist Press",
+          "series": null,
+          "isbn": "0809136252",
+          "audience": "preachers",
+          "significance": "Helps parish priests and deacons preach the Sunday second readings from Paul's letters with historical clarity instead of skipping over them.",
+          "url": "https://doi.org/10.2143/ls.20.2.542299",
+          "urlLabel": "Ministry and the Christian Scriptures (DOI)"
+        },
+        {
+          "title": "Introduction to the New Testament",
+          "year": 1983,
+          "publisher": "Doubleday / SCM Press",
+          "series": null,
+          "isbn": "0385181264",
+          "audience": "general",
+          "significance": "Trained a generation of seminarians and undergraduates in how modern Catholic biblical scholarship reads the texts.",
+          "url": "https://doi.org/10.2143/ls.20.2.542314",
+          "urlLabel": "Louvain Studies Bibliography (DOI)"
+        },
+        {
+          "title": "The Birth of the New Testament & The Many Faces of the Church",
+          "year": 1993,
+          "publisher": "Crossroad / Herder & Herder (1993 & 2003)",
+          "series": null,
+          "isbn": "9780824521356",
+          "audience": "general",
+          "significance": "Accessible portraits of the first Christian generation and the diverse local churches Paul addressed.",
+          "url": "https://d-nb.info/gnd/119285770",
+          "urlLabel": "German National Library Authority Record"
+        },
+        {
+          "title": "Audio & Video Courses on St. Paul (First Thessalonians & Corinthians; Pastoral Epistles)",
+          "year": 2015,
+          "publisher": "Learn25 / Catholic Stream",
+          "series": "Bible Study Lecture Courses",
+          "isbn": null,
+          "audience": "general",
+          "significance": "Brings Fr. Collins's classroom voice directly to parishioners, study groups, and lifelong learners.",
+          "url": "https://learn25.com/",
+          "urlLabel": "Learn25 Catalog"
+        }
+      ]
+    }
+  ],
+  "readingPaths": [
+    {
+      "id": "general",
+      "audience": "Parishioners & General Readers",
+      "prompt": "New to St. Paul or want to hear Fr. Collins's approachable voice first?",
+      "startWith": "The Power of Images in Paul (2008)",
+      "thenRead": "Letters That Paul Did Not Write (1988/2005) or his Learn25 audio lectures on 1 Thessalonians and Corinth",
+      "why": "The Power of Images in Paul opens up Paul's letters through everyday pictures of athletes, builders, parents, and neighbors without requiring Greek or seminary training."
+    },
+    {
+      "id": "preachers",
+      "audience": "Preachers, Deacons & Teachers",
+      "prompt": "Preparing a homily on Sunday's second reading or teaching a parish Bible study?",
+      "startWith": "Preaching the Epistles (1996) & Wealth, Wages, and the Wealthy (2017)",
+      "thenRead": "Second Corinthians in the Paideia series (2013) and 1 Thessalonians in the Jerome Biblical Commentary (2021)",
+      "why": "Written by a scholar who kept parish assignments throughout his career, these books translate Greco-Roman background straight into clear, preachable pastoral insight."
+    },
+    {
+      "id": "scholars",
+      "audience": "Biblical Scholars & Graduate Students",
+      "prompt": "Working closely with the Greek text, ancient rhetoric, and epistolary structure?",
+      "startWith": "First Corinthians (Sacra Pagina Vol. 7, 1999)",
+      "thenRead": "1 & 2 Timothy and Titus (New Testament Library, 2002) and Studies on the First Letter to the Thessalonians (BETL 66, 1984)",
+      "why": "Collins's fresh literal translation, comparative Hellenistic moralist evidence, and mastery of rhetorical structure make these anchor references across Pauline studies."
+    }
+  ],
+  "criticalReception": [
+    {
+      "reviewer": "I. Howard Marshall",
+      "journal": "Evangelical Quarterly",
+      "year": 1986,
+      "workReviewed": "Studies on the First Letter to the Thessalonians",
+      "note": "Reviewed by one of the twentieth century's leading New Testament scholars, engaging Collins's Louvain monograph on Paul's earliest letter.",
+      "url": "https://doi.org/10.1163/27725472-05803015"
+    },
+    {
+      "reviewer": "Lothar Wehr",
+      "journal": "Biblische Zeitschrift",
+      "year": 2001,
+      "workReviewed": "First Corinthians (Sacra Pagina Vol. 7)",
+      "note": "International German biblical journal review of Collins's award-winning Sacra Pagina commentary on 1 Corinthians.",
+      "url": "https://doi.org/10.30965/25890468-04501031"
+    },
+    {
+      "reviewer": "Judith Lieu",
+      "journal": "The Expository Times",
+      "year": 2003,
+      "workReviewed": "1 & 2 Timothy and Titus: A Commentary",
+      "note": "Evaluated in Britain's historic biblical review journal by future Lady Margaret's Professor of Divinity at Cambridge.",
+      "url": "https://doi.org/10.1177/001452460311401216"
+    },
+    {
+      "reviewer": "Frances Young",
+      "journal": "Theology Today",
+      "year": 2004,
+      "workReviewed": "1 & 2 Timothy and Titus: A Commentary",
+      "note": "Reviewed by the renowned patristic and New Testament scholar from the University of Birmingham.",
+      "url": "https://doi.org/10.1177/004057360406100120"
+    },
+    {
+      "reviewer": "Adam Gilbert Bartholomew",
+      "journal": "Homiletic",
+      "year": 2009,
+      "workReviewed": "The Power of Images in Paul",
+      "note": "Reviewed in the journal of the Academy of Homiletics, highlighting its value for preachers interpreting Pauline metaphor.",
+      "url": "https://doi.org/10.15695/hmltc.v34i2.3351"
+    },
+    {
+      "reviewer": "Joseph G. Mueller, S.J.",
+      "journal": "Horizons",
+      "year": 2015,
+      "workReviewed": "Accompanied by a Believing Wife",
+      "note": "Reviewed in the journal of the College Theology Society (Cambridge University Press).",
+      "url": "https://doi.org/10.1017/hor.2015.1"
+    },
+    {
+      "reviewer": "Thomas B. Slater",
+      "journal": "Review & Expositor",
+      "year": 2017,
+      "workReviewed": "Second Corinthians (Paideia)",
+      "note": "Evaluated in the ecumenical Baptist theological journal for students, pastors, and biblical interpreters.",
+      "url": "https://doi.org/10.1177/0034637316689562d"
+    },
+    {
+      "reviewer": "Francis M. Macatangay",
+      "journal": "The Catholic Biblical Quarterly",
+      "year": 2019,
+      "workReviewed": "Wealth, Wages, and the Wealthy",
+      "note": "Reviewed in the flagship journal of the Catholic Biblical Association of America.",
+      "url": "https://doi.org/10.1353/cbq.2019.0127"
+    }
+  ]
+}

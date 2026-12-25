@@ -1,0 +1,19 @@
+{
+  "name": "father-collins-monograph",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "verify": "node scripts/verify.mjs",
+    "deploy": "./scripts/deploy.sh"
+  },
+  "devDependencies": {
+    "@fontsource/eb-garamond": "^5.2.5",
+    "@fontsource/inter": "^5.2.5",
+    "axe-core": "^4.10.2",
+    "html-validate": "^9.3.0",
+    "lighthouse": "^12.4.0",
+    "playwright-core": "^1.51.1"
+  }
+}
