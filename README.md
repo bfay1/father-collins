@@ -1,6 +1,6 @@
-# Rev. Raymond F. Collins, S.T.D.
+# Rev. Raymond F. Collins, Doctor of Sacred Theology
 
-Static monograph and Pauline bibliography honoring Rev. Raymond F. Collins, S.T.D. Built from validated JSON data with self-hosted fonts, zero client JavaScript, and a print-ready keepsake stylesheet.
+Static monograph and Pauline bibliography honoring Rev. Raymond F. Collins, Doctor of Sacred Theology. Built from validated JSON data with self-hosted fonts, zero client JavaScript, and a print-ready keepsake stylesheet.
 
 ## Layout
 

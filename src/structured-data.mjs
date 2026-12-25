@@ -33,7 +33,7 @@ export function buildStructuredData(model, siteOrigin) {
     name: subject.fullName,
     alternateName: [subject.displayName, subject.familiarName],
     honorificPrefix: 'Rev.',
-    honorificSuffix: 'S.T.D.',
+    honorificSuffix: 'Doctor of Sacred Theology',
     jobTitle: 'Catholic Priest and New Testament Scholar',
     description: subject.coreArc,
     birthDate: subject.birthDate,

@@ -111,7 +111,7 @@ function renderSectionOneAside(model, totalWorks) {
                 </div>
                 <div class="mono-dossier__row">
                   <dt>Doctorate</dt>
-                  <dd>S.T.D., KU Leuven (<time datetime="1962">1962</time>)</dd>
+                  <dd>Doctor of Sacred Theology, KU Leuven (<time datetime="1962">1962</time>)</dd>
                 </div>
                 <div class="mono-dossier__row">
                   <dt>Selected Corpus</dt>
@@ -166,7 +166,7 @@ function renderOgSvg(model) {
   <line x1="72" y1="78" x2="1128" y2="78" stroke="#1c1917" stroke-width="3"/>
   <line x1="72" y1="84" x2="1128" y2="84" stroke="#1c1917" stroke-width="1"/>
   <text x="72" y="134" font-family="'Inter', system-ui, -apple-system, sans-serif" font-size="16" font-weight="600" letter-spacing="3" fill="#7b1e2b">LIVING TRIBUTE &amp; SCHOLARLY BIBLIOGRAPHY · DIOCESE OF PROVIDENCE</text>
-  <text x="72" y="216" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="68" font-weight="500" fill="#1c1917">${escXml(subject.displayName)}</text>
+  <text x="72" y="210" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="47" font-weight="500" fill="#1c1917">${escXml(subject.displayName)}</text>
   <line x1="72" y1="244" x2="1128" y2="244" stroke="#eae2d4" stroke-width="1"/>
   <text x="72" y="312" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="34" font-style="italic" fill="#524b45">A Providence parish priest whose life's work reshaped</text>
   <text x="72" y="358" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="34" font-style="italic" fill="#524b45">how the modern world reads St. Paul.</text>
@@ -175,7 +175,7 @@ function renderOgSvg(model) {
   <line x1="854" y1="268" x2="1128" y2="268" stroke="#7b1e2b" stroke-width="3"/>
   <text x="991" y="334" text-anchor="middle" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="40" font-weight="500" letter-spacing="7" fill="#7b1e2b">R · F · C</text>
   <line x1="904" y1="358" x2="1078" y2="358" stroke="#d9d0c1" stroke-width="1"/>
-  <text x="991" y="390" text-anchor="middle" font-family="'Inter', system-ui, sans-serif" font-size="13.5" font-weight="600" letter-spacing="1.5" fill="#524b45">S.T.D. · KU LEUVEN</text>
+  <text x="991" y="390" text-anchor="middle" font-family="'Inter', system-ui, sans-serif" font-size="13.5" font-weight="600" letter-spacing="1.5" fill="#524b45">KU LEUVEN · 1962</text>
   <text x="991" y="416" text-anchor="middle" font-family="'Inter', system-ui, sans-serif" font-size="13.5" fill="#524b45">ORDAINED 1959</text>
   <text x="991" y="442" text-anchor="middle" font-family="'Inter', system-ui, sans-serif" font-size="13.5" fill="#524b45">20+ BOOKS ON ST. PAUL</text>
   <line x1="72" y1="498" x2="1128" y2="498" stroke="#d9d0c1" stroke-width="1.5"/>
@@ -230,7 +230,7 @@ export function renderMonograph(model, options) {
       : paulineWorks.lastVerified;
 
   const totalWorks = paulineWorks.pillars.reduce((sum, p) => sum + p.works.length, 0);
-  const pageTitle = `${subject.displayName} · Parish Priest and Pauline Scholar`;
+  const pageTitle = subject.displayName;
   const pageDescription = `${subject.tagline} Living tribute, chronological vita, reading guide, and verified Pauline bibliography covering Louvain, CUA, Brown, and Providence.`;
   const canonicalUrl = `${siteOrigin}/`;
   const ogPngUrl = `${siteOrigin}/og-card.png`;

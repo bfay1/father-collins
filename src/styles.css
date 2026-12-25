@@ -176,10 +176,11 @@ a:focus-visible,
 }
 
 .mono-title {
-  font-size: clamp(2.25rem, 4.6vw, 3.65rem);
-  line-height: 1.08;
+  font-size: clamp(2.05rem, 3.65vw, 3.1rem);
+  line-height: 1.1;
   font-weight: 500;
   letter-spacing: -0.01em;
+  text-wrap: balance;
   margin: 0 0 0.85rem;
 }
 

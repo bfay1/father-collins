@@ -53,17 +53,8 @@ run_cmd() {
 PROJECT_NUMBER="$(gcloud projects describe "${PROJECT_ID}" --format='value(projectNumber)')"
 ENABLED_APIS="$(gcloud services list --enabled --project="${PROJECT_ID}" --format='value(config.name)')"
 
-EXISTING_URL=""
-if grep -qx "run.googleapis.com" <<< "$ENABLED_APIS"; then
-  EXISTING_URL="$(gcloud run services describe "${SERVICE}" --region="${REGION}" --project="${PROJECT_ID}" --format='value(status.url)' 2>/dev/null || true)"
-fi
-
 if [[ -z "${SITE_URL:-}" ]]; then
-  if [[ -n "$EXISTING_URL" ]]; then
-    SITE_URL="$EXISTING_URL"
-  else
-    SITE_URL="https://${SERVICE}-${PROJECT_NUMBER}.${REGION}.run.app"
-  fi
+  SITE_URL="https://${SERVICE}-${PROJECT_NUMBER}.${REGION}.run.app"
 fi
 export SITE_URL
 echo "Site URL: ${SITE_URL}"
