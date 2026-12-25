@@ -420,8 +420,9 @@ try {
 
   await fs.writeFile(path.join(OUT_DIR, 'verify-report.json'), JSON.stringify(results, null, 2));
   console.log(JSON.stringify(results, null, 2));
-  if (!results.passed) process.exit(1);
 } finally {
   if (browser) await browser.close();
   if (server) server.close();
 }
+
+process.exit(results.passed ? 0 : 1);
