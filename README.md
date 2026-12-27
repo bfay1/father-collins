@@ -80,6 +80,14 @@ python3 -m http.server 8080 --directory dist
 
 ## Deploying
 
+### Netlify
+
+Link `bfay1/father-collins` in Netlify, select `main` as the production branch, and leave automatic publishing enabled. Every push or merge to `main` should publish the updated site, regardless of who authored it. For this public repo, select **Build without sensitive variables** under **Untrusted deploys policy** so contributors outside the Netlify team can trigger builds without manual approval.
+
+`netlify.toml` installs the Chromium shell for the social image, builds with Node 24, and publishes only `dist/`. Canonical links, the sitemap, and social images use Netlify’s production `URL` unless you override `SITE_URL`. The site asks search engines not to index it.
+
+### Manual Cloud Run deployment
+
 Preview the exact Google Cloud commands without making changes:
 
 ```bash
