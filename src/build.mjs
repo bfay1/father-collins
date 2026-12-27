@@ -109,7 +109,10 @@ async function main() {
   ]);
 
   const model = parseMonographData({ biography, paulineWorks, familyAndParish });
-  const rendered = renderMonograph(model, { siteOrigin });
+  const rendered = renderMonograph(model, {
+    siteOrigin,
+    noIndex: process.env.NO_INDEX === 'true',
+  });
 
   await fs.rm(DIST_TMP, { recursive: true, force: true });
   const tmpFontsDir = path.join(DIST_TMP, 'fonts');
@@ -150,7 +153,8 @@ async function main() {
         outputDir: DIST_DIR,
         works: workCount,
         fonts: FONT_FILES.length,
-        hasPortrait: Boolean(model.family.portrait),
+        hasPortrait: rendered.indexHtml.includes('class="masthead-portrait"'),
+        hasFamilyPortrait: Boolean(model.family.portrait),
         memoriesCount: model.family.memories.length,
       },
       null,

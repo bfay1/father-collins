@@ -1,0 +1,8 @@
+[build]
+  command = "node node_modules/playwright-core/cli.js install --only-shell chromium && npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "24"
+  SITE_URL = "https://elaborate-fairy-f38a3d.netlify.app"
+  NO_INDEX = "true"

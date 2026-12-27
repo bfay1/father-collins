@@ -149,7 +149,7 @@ if (!targetUrl) {
       res.writeHead(200, {
         'Content-Type': MIME[ext] || 'application/octet-stream',
         'Strict-Transport-Security': 'max-age=31536000; includeSubDomains; preload',
-        'Content-Security-Policy': "default-src 'self'; img-src 'self' data:; style-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'",
+        'Content-Security-Policy': "default-src 'self'; img-src 'self' data: https://www.learn25.com/wp-content/uploads/2012/03/CollinsR-250.jpg; style-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'; frame-ancestors 'none'",
         'X-Content-Type-Options': 'nosniff',
         'Referrer-Policy': 'strict-origin-when-cross-origin',
         'Permissions-Policy': 'camera=(), microphone=(), geolocation=()',
@@ -243,6 +243,10 @@ try {
 
   await page.goto(targetUrl, { waitUntil: 'networkidle' });
   await page.evaluate(() => document.fonts.ready);
+  results.portraitLoaded = await page.evaluate(() => {
+    const image = document.querySelector('.masthead-portrait img');
+    return Boolean(image?.complete && image.naturalWidth > 0);
+  });
 
   const pageMeta = await page.evaluate(() => {
     const getMeta = (prop) =>
@@ -403,6 +407,7 @@ try {
 
   results.passed =
     results.http.status === 200 &&
+    results.portraitLoaded &&
     results.htmlValidation.valid &&
     results.structuredData.valid &&
     results.openGraph.valid &&

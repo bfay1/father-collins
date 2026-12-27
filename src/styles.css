@@ -175,6 +175,44 @@ a:focus-visible,
   margin: 0 0 1rem;
 }
 
+.masthead-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) min(26vw, 234px);
+  align-items: center;
+  gap: 3vw;
+  margin-bottom: 1.5rem;
+}
+
+.masthead-intro .mono-subtitle { margin-bottom: 0; }
+
+@media (max-width: 640px) {
+  .masthead-intro {
+    grid-template-columns: 1fr;
+    gap: 1.2rem;
+    text-align: center;
+  }
+  .masthead-intro .mono-subtitle { margin-inline: auto; }
+}
+
+.masthead-portrait {
+  text-align: center;
+  margin: 0;
+  color: var(--ink);
+  font-size: .83rem;
+}
+
+.masthead-portrait img {
+  width: 224px;
+  max-width: calc(100% - 10px);
+  height: auto;
+  display: block;
+  margin: 0 auto .35rem;
+  padding: 4px;
+  border: 1px solid var(--rule);
+  background: white;
+  box-sizing: content-box;
+}
+
 .mono-title {
   font-size: clamp(2.05rem, 3.65vw, 3.1rem);
   line-height: 1.1;

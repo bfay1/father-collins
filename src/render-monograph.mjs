@@ -405,10 +405,13 @@ export function renderMonograph(model, options) {
     )
     .join('');
 
+  const robotsMeta = options.noIndex
+    ? '  <meta name="robots" content="noindex, nofollow, noarchive">\n'
+    : '';
   const indexHtml = `<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
+${robotsMeta}  <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>${escHtml(pageTitle)}</title>
   <meta name="description" content="${escHtml(pageDescription)}">
@@ -443,9 +446,16 @@ ${safeJsonLd(structuredData)}
   <a class="skip-link" href="#main-content">Skip to main content</a>
   <div class="mono-shell">
     <header class="mono-masthead">
+      <div class="masthead-intro">
+        <div>
       <p class="mono-eyebrow">Living Tribute &amp; Scholarly Bibliography · Diocese of Providence</p>
       <h1 class="mono-title">${escHtml(subject.displayName)}</h1>
       <p class="mono-subtitle">${escHtml(subject.tagline)}</p>
+        </div>
+      <figure class="masthead-portrait">
+        <img referrerpolicy="no-referrer" src="https://www.learn25.com/wp-content/uploads/2012/03/CollinsR-250.jpg" width="224" height="224" alt="Father Raymond F. Collins smiling in his clerical collar">
+      </figure>
+      </div>
       <div class="mono-meta-strip">
         <span>Born <time datetime="${escHtml(subject.birthDate)}">${escHtml(formatIsoDate(subject.birthDate))}</time> · ${escHtml(subject.birthPlace)}</span>
         <span>Ordained <time datetime="${escHtml(subject.ordinationYear)}">${escHtml(subject.ordinationYear)}</time> (65th Jubilee, <time datetime="2024">2024</time>)</span>
@@ -535,7 +545,7 @@ ${safeJsonLd(structuredData)}
 </html>
 `;
 
-  const robotsTxt = `User-agent: *
+  const robotsTxt = options.noIndex ? 'User-agent: *\nDisallow: /\n' : `User-agent: *
 Allow: /
 
 Sitemap: ${siteOrigin}/sitemap.xml
