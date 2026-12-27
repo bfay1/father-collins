@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "lastVerified": "2026-12-24",
+  "lastVerified": "2026-12-26",
   "subject": {
     "fullName": "Raymond Francis Collins",
     "displayName": "Rev. Raymond F. Collins, Doctor of Sacred Theology",
@@ -9,8 +9,8 @@
     "birthPlace": "Providence, Rhode Island",
     "diocese": "Roman Catholic Diocese of Providence",
     "ordinationYear": 1959,
-    "tagline": "A Providence priest whose life's work reshaped how the modern world reads St. Paul.",
-    "coreArc": "Growing up in a Providence, Rhode Island parish, Raymond Collins wanted to be a parish priest. Mentors in school saw his extraordinary mind and urged him into advanced theological study, setting him on a path to Louvain and Washington as one of the world's foremost interpreters of St. Paul. Across more than six decades of scholarship, teaching, and academic leadership, he kept parish assignments and never left pastoral ministry behind.",
+    "tagline": "A Providence parish priest and distinguished scholar of St. Paul.",
+    "coreArc": "According to personal recollections, Raymond Collins grew up in a Providence parish aspiring to the priesthood, and mentors encouraged his advanced studies. He became a distinguished New Testament scholar, professor and academic leader at Leuven and Washington, while retaining a deep commitment to pastoral ministry.",
     "authorities": [
       {
         "label": "Library of Congress (n82085076)",
@@ -31,11 +31,6 @@
         "label": "ISNI (0000 0003 8442 8321)",
         "id": "0000000384428321",
         "url": "https://isni.org/isni/0000000384428321"
-      },
-      {
-        "label": "Wikipedia Entry",
-        "id": "Raymond_Collins_(priest)",
-        "url": "https://en.wikipedia.org/wiki/Raymond_Collins_(priest)"
       }
     ]
   },
@@ -43,16 +38,27 @@
     "heading": "A Parish Priest First",
     "paragraphs": [
       {
-        "text": "Before Leuven, Washington, or the international commentary series, Raymond Collins was a boy growing up in a Providence, Rhode Island parish who wanted to serve as a parish priest.",
-        "citationIds": ["lcnaf", "family-context"]
+        "text": "Before Leuven, Washington, or the international commentary series, Raymond Collins was a boy growing up in Blessed Sacrament parish in Providence, Rhode Island who wanted to serve as a parish priest. By his own account, Father Collins was the 84th priest to be ordained from Blessed Sacrament, a vibrant parish serving the Mt. Pleasant and Elmhurst neighborhoods of northwest Providence.",
+        "citationIds": [
+          "family-context"
+        ]
       },
       {
-        "text": "Mentors in his school years recognized an extraordinary intellect and encouraged him to pursue advanced study. Sent by Bishop Russell McVinney to the newly reopened American College of the Immaculate Conception at Louvain in 1953, he earned his Bachelor of Sacred Theology (1959), Licentiate in Sacred Theology (1961), and Doctor of Sacred Theology (1962) and grew into one of the world's leading authorities on St. Paul.",
-        "citationIds": ["lasalle", "selling-1995", "family-context"]
+        "text": "Family friends recall that his school mentors recognized his scholarly gifts and encouraged advanced study. Sent to the American College at Louvain in 1953, he completed his philosophy studies in 1955, then earned his Bachelor of Sacred Theology (1959), Licentiate in Sacred Theology (1961), and Doctor of Sacred Theology (1962). He became a distinguished scholar of St. Paul.",
+        "citationIds": [
+          "lasalle",
+          "selling-1995",
+          "family-context"
+        ]
       },
       {
-        "text": "Yet the seminar room never replaced the altar. Across decades of teaching at KU Leuven and The Catholic University of America, serving as seminary rector and academic dean, and writing more than twenty books, Fr. Collins maintained parish assignments throughout his career. He brought the living humanity of Paul's letters back to ordinary congregations and preachers.",
-        "citationIds": ["selling-1995", "biblio-1995", "ri-catholic-2024", "family-context"]
+        "text": "Yet the seminar room never replaced the altar. Across decades of teaching at KU Leuven and The Catholic University of America, serving as seminary rector and academic dean, and authoring or editing approximately twenty books and more than two hundred articles, Fr. Collins remained committed to pastoral ministry. Family friends recall that he maintained parish assignments throughout his academic career. He brought the living humanity of Paul’s letters back to congregations and preachers.",
+        "citationIds": [
+          "selling-1995",
+          "biblio-1995",
+          "lasalle",
+          "family-context"
+        ]
       }
     ]
   },
@@ -64,9 +70,17 @@
       "title": "Born in Providence, Rhode Island",
       "institution": "Diocese of Providence",
       "location": "Providence, RI",
-      "summary": "Born May 12, 1935 in Providence, where he grew up in a local parish with a calling to become a parish priest.",
-      "citationIds": ["lcnaf", "family-context"],
+      "summary": "Born May 12, 1935 in Providence. Family friends recall that he grew up in Blessed Sacrament parish with a calling to become a parish priest.",
+      "citationIds": [
+        "selling-1995",
+        "lcnaf",
+        "family-context"
+      ],
       "sources": [
+        {
+          "label": "Selling, Louvain Studies (first page)",
+          "url": "https://poj.peeters-leuven.be/first_pages/LS/LS2002002-000001.png"
+        },
         {
           "label": "Library of Congress Name Authority n82085076",
           "url": "https://id.loc.gov/authorities/names/n82085076"
@@ -80,12 +94,15 @@
       "title": "Graduated from La Salle Academy",
       "institution": "La Salle Academy",
       "location": "Providence, RI",
-      "summary": "Completed secondary education at La Salle Academy in Providence, where teachers and mentors recognized his scholarly gifts and encouraged advanced study.",
-      "citationIds": ["lasalle", "family-context"],
+      "summary": "Graduated from La Salle Academy in Providence in 1951. Family friends recall that his mentors encouraged advanced study.",
+      "citationIds": [
+        "lasalle",
+        "family-context"
+      ],
       "sources": [
         {
-          "label": "La Salle Academy (Class of 1951)",
-          "url": "https://www.lasalle-academy.org/"
+          "label": "La Salle Academy alumni profile (2012)",
+          "url": "https://www.lasalle-academy.org/news-detail?pk=637860"
         }
       ]
     },
@@ -96,16 +113,19 @@
       "title": "Theological Studies and Doctorate at Louvain",
       "institution": "American College of the Immaculate Conception and Catholic University of Leuven",
       "location": "Leuven, Belgium",
-      "summary": "Sent by Bishop Russell McVinney of Providence to the American College at Louvain in 1953. Earned the Bachelor of Sacred Theology (1959), Licentiate in Sacred Theology (1961), and Doctor of Sacred Theology (1962) with a doctoral dissertation comparing the Berith-notion of the Cairo Damascus Covenant with the New Testament.",
-      "citationIds": ["selling-1995", "wikipedia"],
+      "summary": "Arrived at the American College in Leuven in 1953 to study philosophy, completing that degree in 1955. Earned the Bachelor of Sacred Theology (1959), Licentiate in Sacred Theology (1961), and Doctor of Sacred Theology (1962), defending a dissertation comparing the concept of covenant in the Cairo Damascus Covenant and the New Testament under Joseph Coppens.",
+      "citationIds": [
+        "selling-1995",
+        "leuven-testimony"
+      ],
       "sources": [
         {
-          "label": "Joseph A. Selling, Louvain Studies 20 (1995)",
-          "url": "https://doi.org/10.2143/ls.20.2.542298"
+          "label": "Selling, Louvain Studies (first page)",
+          "url": "https://poj.peeters-leuven.be/first_pages/LS/LS2002002-000001.png"
         },
         {
-          "label": "Wikipedia Entry",
-          "url": "https://en.wikipedia.org/wiki/Raymond_Collins_(priest)"
+          "label": "Father Collins’s KU Leuven recollection",
+          "url": "https://theo.kuleuven.be/en/50-years-theology-programmes/Testimonial-Collins"
         }
       ]
     },
@@ -116,12 +136,14 @@
       "title": "Ordained for the Diocese of Providence",
       "institution": "Roman Catholic Diocese of Providence",
       "location": "Diocese of Providence",
-      "summary": "Ordained to the priesthood for the Diocese of Providence in 1959. Honored by the diocese and The Rhode Island Catholic in May 2024 on his 65th anniversary of ordination.",
-      "citationIds": ["ri-catholic-2024"],
+      "summary": "Ordained for the Diocese of Providence in 1959. In May 2024, Rhode Island Catholic named him among the priests recognized for 65 years of priesthood.",
+      "citationIds": [
+        "ri-catholic-2024"
+      ],
       "sources": [
         {
-          "label": "The Rhode Island Catholic (May 2024)",
-          "url": "https://thericatholic.com/"
+          "label": "Rhode Island Catholic (May 30, 2024)",
+          "url": "https://www.thericatholic.com/stories/honoring-jubilarian-priests-religious-for-their-service-to-god-and-the-catholic-church,14381"
         }
       ]
     },
@@ -132,32 +154,49 @@
       "title": "Seminary Teaching and Rhode Island Campus Ministry",
       "institution": "Our Lady of Providence Seminary, Pope John XXIII National Seminary, and University of Rhode Island Catholic Center",
       "location": "Rhode Island and Massachusetts",
-      "summary": "Returned home to teach New Testament at Our Lady of Providence Seminary and moral theology at Pope John XXIII National Seminary, and served as second Catholic chaplain and director of the Catholic Center at the University of Rhode Island starting in 1966.",
-      "citationIds": ["selling-1995", "wikipedia"],
+      "summary": "Returned home to teach at Our Lady of Providence Seminary and Pope John XXIII National Seminary. Christ the King’s parish history records his appointment as the second chaplain and director of the URI Catholic Center in 1966 and his successor’s appointment in 1968.",
+      "citationIds": [
+        "selling-1995",
+        "uri-history",
+        "leuven-testimony"
+      ],
       "sources": [
         {
-          "label": "Joseph A. Selling, Louvain Studies 20 (1995)",
+          "label": "Selling, Louvain Studies (1995)",
           "url": "https://doi.org/10.2143/ls.20.2.542298"
+        },
+        {
+          "label": "Christ the King parish history",
+          "url": "https://ctkri.org/our-history/"
         }
       ]
     },
     {
-      "year": "1968–1993",
-      "sortYear": 1968,
+      "year": "1970–1993",
+      "sortYear": 1970,
       "track": "scholarship",
-      "title": "Professor, Ninth Rector, and Editor at KU Leuven",
+      "title": "Professor, Rector, and Editor at KU Leuven",
       "institution": "Katholieke Universiteit Leuven and American College of the Immaculate Conception",
       "location": "Leuven, Belgium",
-      "summary": "Returned to Leuven in 1968 to teach New Testament. Served as ninth rector of the American College (1971 to 1978), expanding pastoral formation and founding its sabbatical program. Named full professor at KU Leuven (1977), chaired the Programs in English (1975 to 1985), edited Louvain Studies, and also taught part-time at the University of Notre Dame.",
-      "citationIds": ["selling-1995", "biblio-1995"],
+      "summary": "Returned to Leuven in January 1970 to teach New Testament. Shared the American College rectorship with Clement Pribil in fall 1971, assumed sole leadership in 1972, and resigned as rector in 1978. Became a full professor at KU Leuven in 1977 and continued teaching there until 1993. His academic leadership also included work with the English-language theology program and Louvain Studies.",
+      "citationIds": [
+        "selling-1995",
+        "leuven-testimony",
+        "leuven-lust",
+        "college-history"
+      ],
       "sources": [
         {
-          "label": "Joseph A. Selling, Louvain Studies 20 (1995)",
-          "url": "https://doi.org/10.2143/ls.20.2.542298"
+          "label": "Father Collins’s KU Leuven recollection",
+          "url": "https://theo.kuleuven.be/en/50-years-theology-programmes/Testimonial-Collins"
         },
         {
-          "label": "Bibliography of the Work of Raymond F. Collins (1995)",
-          "url": "https://doi.org/10.2143/ls.20.2.542314"
+          "label": "Johan Lust’s KU Leuven recollection",
+          "url": "https://theo.kuleuven.be/en/50-years-theology-programmes/Testimonial-Lust"
+        },
+        {
+          "label": "New Catholic Encyclopedia: American College at Louvain",
+          "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/louvain-american-college"
         }
       ]
     },
@@ -168,16 +207,24 @@
       "title": "Professor of New Testament and Dean at CUA",
       "institution": "The Catholic University of America",
       "location": "Washington, D.C.",
-      "summary": "Appointed Professor of New Testament and Dean of the School of Religious Studies at The Catholic University of America in 1993. Taught at CUA until retiring in 2006 while publishing major commentaries on First Corinthians and the Pastoral Epistles and maintaining parish ministry.",
-      "citationIds": ["selling-1995", "wikipedia", "family-context"],
+      "summary": "Appointed Professor of New Testament and Dean of the School of Religious Studies in 1993. Served as dean until 1999 and continued as a professor until retirement in 2006, publishing major commentaries on First Corinthians and the Pastoral Epistles.",
+      "citationIds": [
+        "selling-1995",
+        "cua-1999",
+        "lasalle"
+      ],
       "sources": [
         {
-          "label": "Joseph A. Selling, Louvain Studies 20 (1995)",
+          "label": "Selling, Louvain Studies (1995)",
           "url": "https://doi.org/10.2143/ls.20.2.542298"
         },
         {
-          "label": "Wikipedia Entry",
-          "url": "https://en.wikipedia.org/wiki/Raymond_Collins_(priest)"
+          "label": "National Catholic Reporter (June 4, 1999)",
+          "url": "https://natcath.org/NCR_Online/archives2/1999b/060499/060499h.htm"
+        },
+        {
+          "label": "La Salle Academy alumni profile (2012)",
+          "url": "https://www.lasalle-academy.org/news-detail?pk=637860"
         }
       ]
     },
@@ -189,7 +236,10 @@
       "institution": "KU Leuven and Peeters Publishers",
       "location": "Leuven, Belgium",
       "summary": "Colleagues dedicated a special double issue of Louvain Studies (Vol. 20, Nos. 2–3), 'The Ministry of the Word: Essays in Honor of Prof. Dr. Raymond F. Collins', opening with a career biography and closing with a bibliography of his publications.",
-      "citationIds": ["ministry-1995", "biblio-1995"],
+      "citationIds": [
+        "ministry-1995",
+        "biblio-1995"
+      ],
       "sources": [
         {
           "label": "Louvain Studies Vol. 20 (1995)",
@@ -202,22 +252,30 @@
       ]
     },
     {
-      "year": "2006–Present",
+      "year": "After 2006",
       "sortYear": 2006,
       "track": "providence-parish",
-      "title": "Visiting Scholar at Brown and Continuing Parish Ministry",
+      "title": "Visiting Scholar at Brown and Later Scholarship",
       "institution": "Brown University and Diocese of Providence",
-      "location": "Providence and Barrington, RI",
-      "summary": "Returned to Rhode Island as Visiting Scholar in the Department of Religious Studies at Brown University, continuing to publish landmark Pauline works including The Power of Images in Paul, Second Corinthians, Wealth, Wages, and the Wealthy, and 1 Thessalonians in The Jerome Biblical Commentary for the Twenty-First Century, while celebrating Mass in the Diocese of Providence, including at St. Luke's Parish.",
-      "citationIds": ["jbc-2021", "litpress", "wikipedia"],
+      "location": "Providence, RI",
+      "summary": "Following retirement, returned to Rhode Island and was a visiting scholar at Brown University, as documented in 2010 and 2012. Continued to publish Pauline works, including The Power of Images in Paul, Second Corinthians, Wealth, Wages, and the Wealthy, and the 1 Thessalonians chapter in The Jerome Biblical Commentary for the Twenty-First Century.",
+      "citationIds": [
+        "obo-2010",
+        "lasalle",
+        "jbc-2021"
+      ],
       "sources": [
         {
-          "label": "The Jerome Biblical Commentary for the Twenty-First Century (2021)",
-          "url": "https://doi.org/10.5040/9781350182875.072"
+          "label": "Oxford Bibliographies (2010)",
+          "url": "https://doi.org/10.1093/obo/9780195393361-0089"
         },
         {
-          "label": "Wikipedia Entry",
-          "url": "https://en.wikipedia.org/wiki/Raymond_Collins_(priest)"
+          "label": "La Salle Academy alumni profile (2012)",
+          "url": "https://www.lasalle-academy.org/news-detail?pk=637860"
+        },
+        {
+          "label": "Jerome commentary chapter (2021 online)",
+          "url": "https://doi.org/10.5040/9781350182875.072"
         }
       ]
     }
@@ -225,41 +283,54 @@
   "honorsAndLeadership": [
     {
       "year": "1971–1978",
-      "title": "Ninth Rector, American College of the Immaculate Conception",
-      "detail": "Expanded pastoral formation and founded the sabbatical program for priests and religious at Louvain.",
-      "citationIds": ["selling-1995"],
-      "sourceLabel": "Selling, Louvain Studies 20 (1995)",
-      "sourceUrl": "https://doi.org/10.2143/ls.20.2.542298"
+      "title": "Rector, American College of the Immaculate Conception",
+      "detail": "Co-rector with Clement Pribil in fall 1971; assumed sole leadership in 1972 and resigned as rector in 1978.",
+      "citationIds": [
+        "college-history",
+        "leuven-lust"
+      ],
+      "sourceLabel": "New Catholic Encyclopedia: American College at Louvain",
+      "sourceUrl": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/louvain-american-college"
     },
     {
-      "year": "1975–1985",
-      "title": "Chair of Programs in English and Editor of Louvain Studies",
-      "detail": "Directed KU Leuven's international English-language theology programs and its flagship English theological journal.",
-      "citationIds": ["selling-1995"],
-      "sourceLabel": "Selling, Louvain Studies 20 (1995)",
-      "sourceUrl": "https://doi.org/10.2143/ls.20.2.542298"
+      "year": "1970s–1980s",
+      "title": "English-Language Theology and Louvain Studies",
+      "detail": "Contributed to Leuven’s international English-language theology program and academic publishing. The precise chairmanship dates and editorial tenure remain to be confirmed.",
+      "citationIds": [
+        "selling-1995",
+        "leuven-testimony"
+      ],
+      "sourceLabel": "Father Collins’s KU Leuven recollection",
+      "sourceUrl": "https://theo.kuleuven.be/en/50-years-theology-programmes/Testimonial-Collins"
     },
     {
       "year": "1995",
       "title": "Festschrift: The Ministry of the Word (Louvain Studies Vol. 20)",
       "detail": "International scholars honored his scholarship and pastoral vision with a dedicated double issue.",
-      "citationIds": ["biblio-1995"],
+      "citationIds": [
+        "biblio-1995"
+      ],
       "sourceLabel": "Louvain Studies 20 (1995), pp. 332–340",
       "sourceUrl": "https://doi.org/10.2143/ls.20.2.542314"
     },
     {
       "year": "2000",
       "title": "Catholic Press Association Award for First Corinthians",
-      "detail": "Recognized his Sacra Pagina Vol. 7 commentary (Liturgical Press, 1999) for uniting historical-critical rigor with pastoral clarity.",
-      "citationIds": ["litpress"],
-      "sourceLabel": "Liturgical Press Catalog",
-      "sourceUrl": "https://litpress.org/"
+      "detail": "Received a Catholic Press Association award in 2000 for his Sacra Pagina commentary.",
+      "citationIds": [
+        "litpress"
+      ],
+      "sourceLabel": "Liturgical Press: First Corinthians",
+      "sourceUrl": "https://litpress.org/Products/5809/Sacra-Pagina-First-Corinthians"
     },
     {
-      "year": "2010 & 2021",
-      "title": "Commissioned Reference Author for Oxford and Jerome 21st Century",
-      "detail": "Invited by Oxford University Press for the Oxford Bibliographies entry on the Pastorals and by T&T Clark / Bloomsbury for 1 Thessalonians in The Jerome Biblical Commentary for the Twenty-First Century.",
-      "citationIds": ["obo-2010", "jbc-2021"],
+      "year": "2010 & 2021/2022",
+      "title": "Reference Author for Oxford and the Jerome Commentary",
+      "detail": "Authored the Oxford Bibliographies entry on the Pastorals and the chapter on 1 Thessalonians in the Jerome commentary (online 2021, print 2022).",
+      "citationIds": [
+        "obo-2010",
+        "jbc-2021"
+      ],
       "sourceLabel": "Jerome Biblical Commentary 21st C. (DOI)",
       "sourceUrl": "https://doi.org/10.5040/9781350182875.072"
     },
@@ -267,9 +338,11 @@
       "year": "2024",
       "title": "65th Anniversary of Priestly Ordination",
       "detail": "Honored as a jubilarian priest of the Roman Catholic Diocese of Providence in May 2024.",
-      "citationIds": ["ri-catholic-2024"],
-      "sourceLabel": "The Rhode Island Catholic (May 2024)",
-      "sourceUrl": "https://thericatholic.com/"
+      "citationIds": [
+        "ri-catholic-2024"
+      ],
+      "sourceLabel": "Rhode Island Catholic (May 30, 2024)",
+      "sourceUrl": "https://www.thericatholic.com/stories/honoring-jubilarian-priests-religious-for-their-service-to-god-and-the-catholic-church,14381"
     }
   ],
   "references": [
@@ -277,23 +350,23 @@
       "id": "lcnaf",
       "category": "authority",
       "citation": "Library of Congress Name Authority File, 'Collins, Raymond F., 1935-' (LCNAF n82085076; cross-referenced with VIAF 275362258, ISNI 0000 0003 8442 8321, and German National Library GND 119285770).",
-      "note": "Verifies full name, May 12, 1935 birth date, Providence birthplace, and authorized bibliography records.",
+      "note": "Authority record for the name and linked identifiers. Birth details are independently corroborated by Selling’s biographical article.",
       "url": "https://id.loc.gov/authorities/names/n82085076",
       "urlLabel": "id.loc.gov/authorities/names/n82085076"
     },
     {
       "id": "lasalle",
       "category": "institutional",
-      "citation": "La Salle Academy, Providence, Rhode Island, Alumni Records (Class of 1951).",
-      "note": "Secondary education in Providence prior to entering seminary formation for the Diocese of Providence.",
-      "url": "https://www.lasalle-academy.org/",
-      "urlLabel": "lasalle-academy.org"
+      "citation": "La Salle Academy, alumni profile of Rev. Raymond F. Collins (April 2, 2012).",
+      "note": "Confirms Class of 1951, previous academic posts, publication output and visiting scholar affiliation at Brown.",
+      "url": "https://www.lasalle-academy.org/news-detail?pk=637860",
+      "urlLabel": "La Salle Academy alumni profile"
     },
     {
       "id": "selling-1995",
       "category": "scholarly",
       "citation": "Joseph A. Selling, 'Raymond F. Collins: U.S.A.-K.U.L.-C.U.A.', Louvain Studies 20, nos. 2–3 (1995): 104–111.",
-      "note": "Biographical career tribute opening the 1995 Louvain Studies Festschrift, documenting his degrees, rectorship, KU Leuven faculty leadership, and appointment at The Catholic University of America.",
+      "note": "Biographical tribute; the publicly available first page establishes birth details, education and dissertation. The complete article is available through the DOI.",
       "url": "https://doi.org/10.2143/ls.20.2.542298",
       "urlLabel": "doi.org/10.2143/ls.20.2.542298"
     },
@@ -316,74 +389,106 @@
     {
       "id": "ri-catholic-2024",
       "category": "institutional",
-      "citation": "The Rhode Island Catholic, Diocese of Providence Priest Jubilarian Recognition (May 2024).",
-      "note": "Honored Fr. Raymond F. Collins among 65th-anniversary ordination jubilarians of the Diocese of Providence.",
-      "url": "https://thericatholic.com/",
-      "urlLabel": "thericatholic.com"
+      "citation": "Rhode Island Catholic, “Honoring jubilarian priests, religious for their service to God and the Catholic Church,” May 30, 2024.",
+      "note": "Names Rev. Raymond F. Collins among the 65-year priest jubilarians; does not establish attendance at the event.",
+      "url": "https://www.thericatholic.com/stories/honoring-jubilarian-priests-religious-for-their-service-to-god-and-the-catholic-church,14381",
+      "urlLabel": "Original jubilee article"
     },
     {
       "id": "obo-2010",
       "category": "scholarly",
       "citation": "Raymond F. Collins, 'Pastorals', Oxford Bibliographies in Biblical Studies (Oxford University Press, 2010).",
-      "note": "Commissioned scholarly bibliography on 1 & 2 Timothy and Titus.",
+      "note": "Research guide to the Pastoral Epistles, published September 13, 2010; lists Brown University as the author’s affiliation.",
       "url": "https://doi.org/10.1093/obo/9780195393361-0089",
       "urlLabel": "doi.org/10.1093/obo/9780195393361-0089"
     },
     {
       "id": "jbc-2021",
       "category": "scholarly",
-      "citation": "Raymond F. Collins, '1 Thessalonians', in The Jerome Biblical Commentary for the Twenty-First Century (T&T Clark / Bloomsbury, 2021).",
-      "note": "Commissioned commentary on Paul's earliest letter in the flagship twenty-first-century Catholic biblical reference.",
+      "citation": "Raymond F. Collins, “1 Thessalonians,” in The Jerome Biblical Commentary for the Twenty-First Century (T&T Clark / Bloomsbury; online 2021, print 2022).",
+      "note": "Commentary chapter with its own DOI; ISBN refers to the containing volume.",
       "url": "https://doi.org/10.5040/9781350182875.072",
       "urlLabel": "doi.org/10.5040/9781350182875.072"
     },
     {
       "id": "litpress",
       "category": "publisher",
-      "citation": "Publisher catalogs for major Pauline monographs and commentaries: Liturgical Press (Sacra Pagina, Michael Glazier), Baker Academic (Paideia), Westminster John Knox Press (New Testament Library), Peeters Publishers (BETL), and Learn25.",
-      "note": "ISBNs, publication dates, series titles, award records, and audio-video lecture series verified against publisher catalogs and OpenLibrary.",
-      "url": "https://litpress.org/",
-      "urlLabel": "litpress.org"
+      "citation": "Liturgical Press, First Corinthians, Sacra Pagina Vol. 7 (1999).",
+      "note": "Publisher’s book record confirms the 2000 Catholic Press Association award. Individual publisher and library records are linked with each work above.",
+      "url": "https://litpress.org/Products/5809/Sacra-Pagina-First-Corinthians",
+      "urlLabel": "Liturgical Press: First Corinthians"
     },
     {
       "id": "baker",
       "category": "publisher",
       "citation": "Baker Academic, Paideia: Commentaries on the New Testament (Second Corinthians, 2013, ISBN 9780801031861).",
       "note": "Publisher catalog record for Fr. Collins's commentary on 2 Corinthians.",
-      "url": "https://bakerpublishinggroup.com/bakeracademic",
-      "urlLabel": "bakerpublishinggroup.com/bakeracademic"
+      "url": "https://bakerpublishinggroup.com/products/9780801031861_second-corinthians",
+      "urlLabel": "Baker Academic: Second Corinthians"
     },
     {
       "id": "wjk",
       "category": "publisher",
       "citation": "Westminster John Knox Press, The New Testament Library (1 & 2 Timothy and Titus: A Commentary, 2002, ISBN 9780664222475).",
-      "note": "Publisher catalog record for Fr. Collins's commentary on the Pastoral Epistles.",
-      "url": "https://www.wjkbooks.com/",
-      "urlLabel": "wjkbooks.com"
+      "note": "Library catalog record for the Westminster John Knox Press commentary.",
+      "url": "https://libcat.egst.edu.et/cgi-bin/koha/opac-detail.pl?biblionumber=21190",
+      "urlLabel": "Library catalog: 1 & 2 Timothy and Titus"
     },
     {
       "id": "peeters",
       "category": "publisher",
-      "citation": "Peeters Publishers / Leuven University Press, Bibliotheca Ephemeridum Theologicarum Lovaniensium (BETL 66, 1984; BETL 87, 1990) and Louvain Studies.",
-      "note": "Publisher catalog for Fr. Collins's Louvain monographs and journal essays.",
-      "url": "https://www.peeters-leuven.be/",
-      "urlLabel": "peeters-leuven.be"
+      "citation": "Leuven University Press / Peeters, Studies on the First Letter to the Thessalonians (BETL 66, 1984).",
+      "note": "Distributor’s volume-specific catalog record; a separate record for BETL 87 is linked in the bibliography.",
+      "url": "https://isdistribution.com/work/studies-on-the-first-letter-to-the-thessalonians/",
+      "urlLabel": "BETL 66 catalog record"
     },
     {
-      "id": "wikipedia",
-      "category": "reference",
-      "citation": "Wikipedia contributors, 'Raymond Collins (priest)', Wikipedia, The Free Encyclopedia.",
-      "note": "Cross-checked secondary overview noting dissertation title, CUA retirement year (2006), and Mass ministry at St. Luke's Parish in the Diocese of Providence.",
-      "url": "https://en.wikipedia.org/wiki/Raymond_Collins_(priest)",
-      "urlLabel": "en.wikipedia.org/wiki/Raymond_Collins_(priest)"
+      "id": "leuven-testimony",
+      "category": "institutional",
+      "citation": "Raymond F. Collins, KU Leuven, 50 Years of Theology Programmes in English: testimonial.",
+      "note": "First-person account of arrival in January 1970 and earlier ministry at URI.",
+      "url": "https://theo.kuleuven.be/en/50-years-theology-programmes/Testimonial-Collins",
+      "urlLabel": "Father Collins’s testimony"
     },
     {
       "id": "family-context",
       "category": "family",
-      "citation": "Biographical context provided by family friends (Providence, Rhode Island, December 2026).",
-      "note": "Documents his early vocation growing up in a Providence parish wanting to be a parish priest, the mentors who encouraged him to pursue advanced study, and his commitment to maintaining parish assignments throughout his career.",
+      "citation": "Father Collins’s personal account, as related by the site contributor; biographical context provided by family friends (Providence, Rhode Island, December 2026).",
+      "note": "Father Collins’s own account identifies him as the 84th priest ordained from Blessed Sacrament. Family friends shared recollections regarding his childhood vocation, mentors, and pastoral assignments; these personal details have not been independently confirmed.",
       "url": null,
       "urlLabel": null
+    },
+    {
+      "id": "leuven-lust",
+      "category": "institutional",
+      "citation": "Johan Lust, KU Leuven, 50 Years of Theology Programmes in English: testimonial.",
+      "note": "Recalls co-leadership in 1971 and Collins taking over in 1972.",
+      "url": "https://theo.kuleuven.be/en/50-years-theology-programmes/Testimonial-Lust",
+      "urlLabel": "Johan Lust’s testimony"
+    },
+    {
+      "id": "college-history",
+      "category": "institutional",
+      "citation": "V. Denis and R. F. Collins, “Louvain, American College at,” New Catholic Encyclopedia.",
+      "note": "Documents co-rectorship in fall 1971, resignation in 1978, and promotion to full professor in 1977.",
+      "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/louvain-american-college",
+      "urlLabel": "New Catholic Encyclopedia"
+    },
+    {
+      "id": "uri-history",
+      "category": "institutional",
+      "citation": "Christ the King Catholic Church, Kingston, Rhode Island, Our History.",
+      "note": "Records appointment as URI Catholic Center chaplain and director in 1966 and succession in 1968.",
+      "url": "https://ctkri.org/our-history/",
+      "urlLabel": "Christ the King parish history"
+    },
+    {
+      "id": "cua-1999",
+      "category": "institutional",
+      "citation": "National Catholic Reporter, June 4, 1999.",
+      "note": "Contemporary reporting confirming end of Collins’s deanship in 1999.",
+      "url": "https://natcath.org/NCR_Online/archives2/1999b/060499/060499h.htm",
+      "urlLabel": "June 4, 1999 report"
     }
   ]
 }
