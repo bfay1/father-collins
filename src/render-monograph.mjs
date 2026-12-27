@@ -223,7 +223,7 @@ function renderOgSvg(model) {
   <text x="72" y="134" font-family="'Inter', system-ui, -apple-system, sans-serif" font-size="16" font-weight="600" letter-spacing="3" fill="#7b1e2b">LIVING TRIBUTE &amp; SCHOLARLY BIBLIOGRAPHY · DIOCESE OF PROVIDENCE</text>
   <text x="72" y="210" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="47" font-weight="500" fill="#1c1917">${escXml(subject.displayName)}</text>
   <line x1="72" y1="244" x2="1128" y2="244" stroke="#eae2d4" stroke-width="1"/>
-  <text x="72" y="312" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="34" font-style="italic" fill="#524b45">A Providence parish priest and</text>
+  <text x="72" y="312" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="34" font-style="italic" fill="#524b45">A Providence priest and</text>
   <text x="72" y="358" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="34" font-style="italic" fill="#524b45">distinguished scholar of St. Paul.</text>
   <text x="72" y="424" font-family="'Inter', system-ui, -apple-system, sans-serif" font-size="15" font-weight="500" letter-spacing="0.4" fill="#524b45">1 &amp; 2 Thessalonians · 1 &amp; 2 Corinthians · Pastoral Epistles · Pauline Imagery</text>
   <rect x="854" y="268" width="274" height="196" fill="#f4efe4" stroke="#d9d0c1" stroke-width="1.5"/>
