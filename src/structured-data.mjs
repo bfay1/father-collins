@@ -45,7 +45,7 @@ export function buildStructuredData(model, siteOrigin) {
       {
         '@type': 'EducationalOrganization',
         name: 'La Salle Academy',
-        url: 'https://www.lasalle-academy.org/',
+        url: 'https://www.lasalle-academy.org/news-detail?pk=637860',
       },
       {
         '@type': 'CollegeOrUniversity',
@@ -89,19 +89,19 @@ export function buildStructuredData(model, siteOrigin) {
   for (const pillar of model.paulineWorks.pillars) {
     for (const work of pillar.works) {
       const workId = `${origin}/#work-${slugify(`${work.year}-${work.title}`)}`;
-      if (work.isbn) {
+      if (work.kind === 'Book') {
         const book = {
           '@type': 'Book',
           '@id': workId,
           name: work.title,
-          author: { '@id': personId },
-          datePublished: String(work.year),
+          [work.role]: { '@id': personId },
+          ...(work.year ? { datePublished: String(work.year) } : {}),
           isbn: work.isbn,
           publisher: {
             '@type': 'Organization',
             name: work.publisher,
           },
-          description: work.significance,
+          description: work.significance + (work.editionNote ? ` ${work.editionNote}` : ''),
           url: work.url,
           inLanguage: 'en',
         };
@@ -114,17 +114,17 @@ export function buildStructuredData(model, siteOrigin) {
         workNodes.push(book);
       } else {
         const article = {
-          '@type': 'ScholarlyArticle',
+          '@type': work.kind,
           '@id': workId,
-          headline: work.title,
+          ...(work.kind === 'ScholarlyArticle' ? { headline: work.title } : {}),
           name: work.title,
-          author: { '@id': personId },
-          datePublished: String(work.year),
+          [work.role]: { '@id': personId },
+          ...(work.year ? { datePublished: String(work.year) } : {}),
           publisher: {
             '@type': 'Organization',
             name: work.publisher,
           },
-          description: work.significance,
+          description: work.significance + (work.editionNote ? ` ${work.editionNote}` : ''),
           url: work.url,
           inLanguage: 'en',
         };
@@ -133,6 +133,9 @@ export function buildStructuredData(model, siteOrigin) {
             '@type': 'CreativeWorkSeries',
             name: work.series,
           };
+        }
+        if (work.kind === 'Chapter' && work.isbn) {
+          article.isPartOf = { '@type': 'Book', name: work.series, isbn: work.isbn };
         }
         workNodes.push(article);
       }

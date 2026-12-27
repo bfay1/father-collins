@@ -115,7 +115,7 @@ function renderSectionOneAside(model, totalWorks) {
                 </div>
                 <div class="mono-dossier__row">
                   <dt>Selected Corpus</dt>
-                  <dd>${escHtml(totalWorks)} major works cataloged here; 20+ books and 200+ articles</dd>
+                  <dd>${escHtml(totalWorks)} major works cataloged here; approximately 20 books authored or edited and 200+ articles</dd>
                 </div>
               </dl>
             </div>
@@ -160,7 +160,7 @@ function renderSourcesSection(references, criticalReception) {
           <li id="ref-${reviewOffset + idx + 1}" class="mono-ref-item">
             <span class="mono-ref-num">[${reviewOffset + idx + 1}]</span>
             <div class="mono-ref-body">
-              <div class="mono-ref-citation">${escHtml(r.reviewer)}, review of <em>${escHtml(r.workReviewed)}</em> by Raymond F. Collins, <em>${escHtml(r.journal)}</em> (<time datetime="${escHtml(r.year)}">${escHtml(r.year)}</time>).</div>
+              <div class="mono-ref-citation">${escHtml(r.reviewer)}, review of <em>${escHtml(r.workReviewed)}</em> by Raymond F. Collins, <em>${escHtml(r.journal)}</em> (<time datetime="${escHtml(r.year)}">${escHtml(r.year)}</time>)${r.bibliographicDetail ? `, ${escHtml(r.bibliographicDetail)}` : ''}.</div>
               <p class="mono-ref-note"><a class="mono-work-link" href="${escHtml(r.url)}" target="_blank" rel="noopener noreferrer">${escHtml(r.url.replace(/^https?:\/\//, ''))}</a></p>
             </div>
           </li>`
@@ -171,11 +171,11 @@ function renderSourcesSection(references, criticalReception) {
       <section class="mono-section" id="sources" aria-labelledby="heading-sources">
         <span class="mono-section-num">Section VI</span>
         <h2 class="mono-h2" id="heading-sources">Sources &amp; References</h2>
-        <p class="mono-thesis">Every biographical date, institutional post, book, and peer review on this page is traced below to its library authority record, academic journal DOI, institutional publication, publisher catalog, or family context.</p>
+        <p class="mono-thesis">The sources below include institutional records, scholarly publications, book and journal records, and attributed personal recollections. Individual book records are also linked in the bibliography.</p>
         <h3 class="mono-subhead">Primary, Authority &amp; Institutional Sources</h3>
         <ol class="mono-ref-list">${refItems}
         </ol>
-        <h3 class="mono-subhead">Cited Journal Peer Reviews</h3>
+        <h3 class="mono-subhead">Selected Scholarly Book Reviews</h3>
         <ol class="mono-ref-list" start="${reviewOffset + 1}">${reviewItems}
         </ol>
       </section>`;
@@ -223,8 +223,8 @@ function renderOgSvg(model) {
   <text x="72" y="134" font-family="'Inter', system-ui, -apple-system, sans-serif" font-size="16" font-weight="600" letter-spacing="3" fill="#7b1e2b">LIVING TRIBUTE &amp; SCHOLARLY BIBLIOGRAPHY · DIOCESE OF PROVIDENCE</text>
   <text x="72" y="210" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="47" font-weight="500" fill="#1c1917">${escXml(subject.displayName)}</text>
   <line x1="72" y1="244" x2="1128" y2="244" stroke="#eae2d4" stroke-width="1"/>
-  <text x="72" y="312" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="34" font-style="italic" fill="#524b45">A Providence priest whose life's work reshaped</text>
-  <text x="72" y="358" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="34" font-style="italic" fill="#524b45">how the modern world reads St. Paul.</text>
+  <text x="72" y="312" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="34" font-style="italic" fill="#524b45">A Providence parish priest and</text>
+  <text x="72" y="358" font-family="'EB Garamond', Georgia, 'Times New Roman', serif" font-size="34" font-style="italic" fill="#524b45">distinguished scholar of St. Paul.</text>
   <text x="72" y="424" font-family="'Inter', system-ui, -apple-system, sans-serif" font-size="15" font-weight="500" letter-spacing="0.4" fill="#524b45">1 &amp; 2 Thessalonians · 1 &amp; 2 Corinthians · Pastoral Epistles · Pauline Imagery</text>
   <rect x="854" y="268" width="274" height="196" fill="#f4efe4" stroke="#d9d0c1" stroke-width="1.5"/>
   <line x1="854" y1="268" x2="1128" y2="268" stroke="#7b1e2b" stroke-width="3"/>
@@ -232,7 +232,7 @@ function renderOgSvg(model) {
   <line x1="904" y1="358" x2="1078" y2="358" stroke="#d9d0c1" stroke-width="1"/>
   <text x="991" y="390" text-anchor="middle" font-family="'Inter', system-ui, sans-serif" font-size="13.5" font-weight="600" letter-spacing="1.5" fill="#524b45">KU LEUVEN · 1962</text>
   <text x="991" y="416" text-anchor="middle" font-family="'Inter', system-ui, sans-serif" font-size="13.5" fill="#524b45">ORDAINED 1959</text>
-  <text x="991" y="442" text-anchor="middle" font-family="'Inter', system-ui, sans-serif" font-size="13.5" fill="#524b45">20+ BOOKS ON ST. PAUL</text>
+  <text x="991" y="442" text-anchor="middle" font-family="'Inter', system-ui, sans-serif" font-size="13.5" fill="#524b45">ABOUT 20 BOOKS</text>
   <line x1="72" y1="498" x2="1128" y2="498" stroke="#d9d0c1" stroke-width="1.5"/>
   <text x="72" y="542" font-family="'Inter', system-ui, -apple-system, sans-serif" font-size="17" font-weight="500" fill="#524b45">Born ${escXml(birthFormatted)} · Providence, Rhode Island</text>
   <text x="1128" y="542" text-anchor="end" font-family="'Inter', system-ui, -apple-system, sans-serif" font-size="17" font-weight="500" fill="#524b45">KU Leuven · CUA · Brown University</text>
@@ -287,7 +287,7 @@ export function renderMonograph(model, options) {
 
   const totalWorks = paulineWorks.pillars.reduce((sum, p) => sum + p.works.length, 0);
   const pageTitle = subject.displayName;
-  const pageDescription = `${subject.tagline} Living tribute, chronological vita, reading guide, and verified Pauline bibliography covering Louvain, CUA, Brown, and Providence.`;
+  const pageDescription = `${subject.tagline} Living tribute, chronological vita, reading guide, and selected Pauline bibliography covering Louvain, CUA, Brown, and Providence.`;
   const canonicalUrl = `${siteOrigin}/`;
   const ogPngUrl = `${siteOrigin}/og-card.png`;
   const ogSvgUrl = `${siteOrigin}/og-card.svg`;
@@ -327,8 +327,8 @@ export function renderMonograph(model, options) {
                 .map(
                   (w) => `
                 <li class="mono-work-item">
-                  <div class="mono-work-title">${escHtml(w.title)} (<time datetime="${escHtml(w.year)}">${escHtml(w.year)}</time>)</div>
-                  <div class="mono-work-meta">${escHtml(w.publisher)}${w.series ? ` · ${escHtml(w.series)}` : ''}${w.isbn ? ` · ISBN ${escHtml(w.isbn)}` : ''}</div>
+                  <div class="mono-work-title">${escHtml(w.title)}${w.role === 'editor' ? ' (editor)' : ''}${w.year ? ` (<time datetime="${escHtml(w.year)}">${escHtml(w.year)}</time>)` : ''}</div>
+                  <div class="mono-work-meta">${escHtml(w.publisher)}${w.series ? ` · ${escHtml(w.series)}` : ''}${w.isbn ? ` · ISBN ${escHtml(w.isbn)}` : ''}${w.editionNote ? ` · ${escHtml(w.editionNote)}` : ''}</div>
                   <p class="mono-work-sig">${escHtml(w.significance)}</p>
                   <a class="mono-work-link" href="${escHtml(w.url)}" target="_blank" rel="noopener noreferrer">${escHtml(w.urlLabel)}</a>
                 </li>`
@@ -398,7 +398,7 @@ export function renderMonograph(model, options) {
       (r) => `
           <article class="mono-review">
             <h3 class="mono-review__head">${escHtml(r.reviewer)} on <em>${escHtml(r.workReviewed)}</em></h3>
-            <div class="mono-review__journal">${escHtml(r.journal)} (<time datetime="${escHtml(r.year)}">${escHtml(r.year)}</time>)</div>
+            <div class="mono-review__journal">${escHtml(r.journal)} (<time datetime="${escHtml(r.year)}">${escHtml(r.year)}</time>)${r.bibliographicDetail ? ` · ${escHtml(r.bibliographicDetail)}` : ''}</div>
             <p class="mono-review__note">${escHtml(r.note)}</p>
             <a class="mono-work-link" href="${escHtml(r.url)}" target="_blank" rel="noopener noreferrer">${escHtml(r.journal)} (${escHtml(r.year)}) DOI Record</a>
           </article>`
@@ -520,7 +520,7 @@ ${safeJsonLd(structuredData)}
 
       <section class="mono-section" id="critical-reception" aria-labelledby="heading-critical-reception">
         <span class="mono-section-num">Section V</span>
-        <h2 class="mono-h2" id="heading-critical-reception">Critical Reception in International Scholarship</h2>
+        <h2 class="mono-h2" id="heading-critical-reception">Selected Scholarly Book Reviews</h2>
         <div class="mono-reviews">${reviewsHtml}
         </div>
       </section>${renderSourcesSection(references, paulineWorks.criticalReception)}${renderMemoriesSection(family.memories)}
@@ -528,7 +528,7 @@ ${safeJsonLd(structuredData)}
 
     <footer class="mono-colophon">
       <span>Compiled from Library of Congress Name Authority (n82085076), Peeters / Louvain Studies, Crossref DOI records, and publisher catalogs.</span>
-      <span>Verified <time datetime="${escHtml(lastVerified)}">${escHtml(formatIsoDate(lastVerified))}</time> · Living Tribute to ${escHtml(subject.displayName)}</span>
+      <span>Sources reviewed <time datetime="${escHtml(lastVerified)}">${escHtml(formatIsoDate(lastVerified))}</time> · Living Tribute to ${escHtml(subject.displayName)}</span>
     </footer>
   </div>
 </body>

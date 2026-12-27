@@ -82,7 +82,7 @@ function parsePortraitSrc(value, pathLabel) {
 
 export function parseSiteOrigin(raw) {
   const value = raw === undefined || raw === null || String(raw).trim() === ''
-    ? 'https://father-collins.run.app'
+    ? 'https://elaborate-fairy-f38a3d.netlify.app'
     : String(raw).trim();
   const parsed = new URL(requireUrl(value, 'SITE_URL'));
   return parsed.origin;
@@ -229,7 +229,10 @@ function parsePaulineWorks(raw) {
         }
         return {
           title: requireString(w.title, `paulineWorks.pillars[${pIdx}].works[${wIdx}].title`),
-          year: requireInteger(w.year, `paulineWorks.pillars[${pIdx}].works[${wIdx}].year`),
+          year: w.year == null ? null : requireInteger(w.year, `paulineWorks.pillars[${pIdx}].works[${wIdx}].year`),
+          role: w.role === 'editor' ? 'editor' : 'author',
+          kind: w.kind || (w.isbn ? 'Book' : 'ScholarlyArticle'),
+          editionNote: optionalString(w.editionNote, `paulineWorks.pillars[${pIdx}].works[${wIdx}].editionNote`),
           publisher: requireString(w.publisher, `paulineWorks.pillars[${pIdx}].works[${wIdx}].publisher`),
           series: optionalString(w.series, `paulineWorks.pillars[${pIdx}].works[${wIdx}].series`),
           isbn: optionalString(w.isbn, `paulineWorks.pillars[${pIdx}].works[${wIdx}].isbn`),
@@ -261,6 +264,7 @@ function parsePaulineWorks(raw) {
       journal: requireString(r.journal, `paulineWorks.criticalReception[${idx}].journal`),
       year: requireInteger(r.year, `paulineWorks.criticalReception[${idx}].year`),
       workReviewed: requireString(r.workReviewed, `paulineWorks.criticalReception[${idx}].workReviewed`),
+      bibliographicDetail: optionalString(r.bibliographicDetail, `paulineWorks.criticalReception[${idx}].bibliographicDetail`),
       note: requireString(r.note, `paulineWorks.criticalReception[${idx}].note`),
       url: requireUrl(r.url, `paulineWorks.criticalReception[${idx}].url`),
     };
