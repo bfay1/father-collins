@@ -82,7 +82,9 @@ python3 -m http.server 8080 --directory dist
 
 ### Netlify
 
-Link `bfay1/father-collins` in Netlify, select `main` as the production branch, and leave automatic publishing enabled. Every push or merge to `main` should publish the updated site, regardless of who authored it. For this public repo, select **Build without sensitive variables** under **Untrusted deploys policy** so contributors outside the Netlify team can trigger builds without manual approval.
+Netlify builds every push or merge to `main` in `bfay1/father-collins` and publishes successful builds to [father-collins.netlify.app](https://father-collins.netlify.app/). This applies to all contributors with permission to update `main`. Pull requests can have separate previews. Previews from outside the team require approval.
+
+Check the [Netlify deploy history](https://app.netlify.com/projects/father-collins/deploys) for the published commit and build logs.
 
 `netlify.toml` installs the Chromium shell for the social image, builds with Node 24, and publishes only `dist/`. Canonical links, the sitemap, and social images use Netlify’s production `URL` unless you override `SITE_URL`. The site asks search engines not to index it.
 

@@ -82,7 +82,7 @@ function parsePortraitSrc(value, pathLabel) {
 
 export function parseSiteOrigin(raw) {
   const value = raw === undefined || raw === null || String(raw).trim() === ''
-    ? 'https://elaborate-fairy-f38a3d.netlify.app'
+    ? 'https://father-collins.netlify.app'
     : String(raw).trim();
   const parsed = new URL(requireUrl(value, 'SITE_URL'));
   return parsed.origin;
